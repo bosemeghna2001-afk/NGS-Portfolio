@@ -1,0 +1,825 @@
+SRR2589044	648692	C	T	missense_variant	MODERATE	mrdB	p.Arg69His
+SRR2589044	1331794	C	A	missense_variant	MODERATE	topA	p.Thr792Lys
+SRR2589044	1733343	G	A	missense_variant	MODERATE	pykF	p.Asp127Asn
+SRR2589044	2103887	ACAGCCAGCCAGCCAGCCAGCCAGCCAGCCAG	ACAGCCAGCCAGCCAGCCAGCCAGCCAGCCAGCCAG	frameshift_variant	HIGH	ECB_01992	p.Arg62fs
+SRR2589044	3444175	G	T	missense_variant	MODERATE	dam	p.Pro141Thr
+SRR2589044	3481820	A	G	missense_variant	MODERATE	malT	p.Thr46Ala
+SRR2589044	3893550	AG	AGG	upstream_gene_variant	MODIFIER	yieM	
+SRR2589044	4100183	A	G	missense_variant	MODERATE	hslU	p.Ser350Pro
+SRR2589044	4431393	TGG	T	frameshift_variant	HIGH	ytfN	p.Gly1176fs
+SRR2584863	9972	T	G	missense_variant	MODERATE	yaaH	p.Asn174Thr
+SRR2584863	263235	G	T	missense_variant	MODERATE	insB-3	p.Arg65Ser
+SRR2584863	281923	G	T	upstream_gene_variant	MODIFIER	yagW	
+SRR2584863	377000	T	G	missense_variant	MODERATE	insB-5	p.Met90Leu
+SRR2584863	433359	CTTTTTTT	CTTTTTTTT	upstream_gene_variant	MODIFIER	insL-2	
+SRR2584863	473901	CCGC	CCGCGC	frameshift_variant	HIGH	ybaL	p.Ala469fs
+SRR2584863	648692	C	T	missense_variant	MODERATE	mrdB	p.Arg69His
+SRR2584863	1331794	C	A	missense_variant	MODERATE	topA	p.Thr792Lys
+SRR2584863	1733343	G	A	missense_variant	MODERATE	pykF	p.Asp127Asn
+SRR2584863	2103887	ACAGCCAGCCAGCCAGCCAGCCAGCCAGCCAG	ACAGCCAGCCAGCCAGCCAGCCAGCCAGCCAGCCAGCCAGCCAGCCAGCCAGCCAG	disruptive_inframe_insertion	MODERATE	ECB_01992	p.Ser54_Ala61dup
+SRR2584863	2333538	AT	ATT	downstream_gene_variant	MODIFIER	elaC	
+SRR2584863	2407766	A	C	missense_variant	MODERATE	insB-18	p.Ser65Arg
+SRR2584863	2446984	A	C	upstream_gene_variant	MODIFIER	ypdG	
+SRR2584863	2618472	G	T	missense_variant	MODERATE	insB-19	p.Arg65Ser
+SRR2584863	2665639	A	T	missense_variant	MODERATE	rplS	p.Leu100Gln
+SRR2584863	2999330	G	A	upstream_gene_variant	MODIFIER	speC	
+SRR2584863	3339313	A	C	missense_variant	MODERATE	fis	p.Tyr51Ser
+SRR2584863	3401754	C	A	missense_variant	MODERATE	rpsG	p.Arg78Leu
+SRR2584863	3481820	A	G	missense_variant	MODERATE	malT	p.Thr46Ala
+SRR2584863	3488669	A	C	missense_variant	MODERATE	glpR	p.Ser180Ala
+SRR2584863	3895000	G	T	upstream_gene_variant	MODIFIER	yieN	
+SRR2584863	3901455	A	AC	frameshift_variant	HIGH	yieO	p.Leu322fs
+SRR2584863	3909807	G	T	upstream_gene_variant	MODIFIER	hdfR	
+SRR2584863	4100183	A	G	missense_variant	MODERATE	hslU	p.Ser350Pro
+SRR2584863	4201958	A	C	missense_variant	MODERATE	iclR	p.Leu201Arg
+SRR2584863	4431393	TGG	T	frameshift_variant	HIGH	ytfN	p.Gly1176fs
+SRR2584863	4616538	A	C	missense_variant	MODERATE	nadR	p.Tyr337Ser
+SRR2584866	1521	C	T	synonymous_variant	LOW	thrA	p.Leu396Leu
+SRR2584866	1612	A	G	missense_variant	MODERATE	thrA	p.Asn426Ser
+SRR2584866	9092	A	G	missense_variant	MODERATE	talB	p.Asn286Ser
+SRR2584866	9972	T	G	missense_variant	MODERATE	yaaH	p.Asn174Thr
+SRR2584866	10563	G	A	upstream_gene_variant	MODIFIER	yaaA	
+SRR2584866	16518	TCCCCCCC	TCCCCCCCC	frameshift_variant	HIGH	insL-1	p.Arg362fs
+SRR2584866	22257	C	T	missense_variant	MODERATE	ECB_00022	p.Ser219Asn
+SRR2584866	38971	A	G	downstream_gene_variant	MODIFIER	carA	
+SRR2584866	42306	A	G	upstream_gene_variant	MODIFIER	caiE	
+SRR2584866	45277	A	G	missense_variant	MODERATE	caiT	p.Met283Thr
+SRR2584866	56613	C	G	missense_variant	MODERATE	ksgA	p.Val5Leu
+SRR2584866	62118	A	G	missense_variant	MODERATE	djlA	p.Gln187Arg
+SRR2584866	64042	G	A	missense_variant	MODERATE	hepA	p.Ala676Val
+SRR2584866	78808	C	T	synonymous_variant	LOW	yabN	p.Thr432Thr
+SRR2584866	80113	A	G	upstream_gene_variant	MODIFIER	yabJ	
+SRR2584866	81158	A	C	missense_variant	MODERATE	setA	p.Glu245Ala
+SRR2584866	87462	A	G	synonymous_variant	LOW	leuO	p.Gln97Gln
+SRR2584866	94370	A	G	missense_variant	MODERATE	ftsI	p.Met52Val
+SRR2584866	98286	C	T	missense_variant	MODERATE	murF	p.Pro278Leu
+SRR2584866	98404	G	A	synonymous_variant	LOW	murF	p.Leu317Leu
+SRR2584866	105581	G	A	stop_gained	HIGH	ddlB	p.Trp182*
+SRR2584866	124045	A	G	missense_variant	MODERATE	aroP	p.Val104Ala
+SRR2584866	125741	T	C	upstream_gene_variant	MODIFIER	nadC	
+SRR2584866	140180	A	G	missense_variant	MODERATE	cueO	p.Thr99Ala
+SRR2584866	146944	T	C	missense_variant	MODERATE	yadH	p.Val147Ala
+SRR2584866	148134	AGGGG	AGGGGG	frameshift_variant	HIGH	yadE	p.Arg86fs
+SRR2584866	157998	GTTTTTTTTT	GTTTTTTTT	frameshift_variant	HIGH	htrE	p.Asn91fs
+SRR2584866	159875	A	G	upstream_gene_variant	MODIFIER	yadL	
+SRR2584866	166078	A	G	missense_variant	MODERATE	hrpB	p.Met375Val
+SRR2584866	171422	C	T	missense_variant	MODERATE	fhuA	p.Ala366Val
+SRR2584866	172553	CAA	CA	frameshift_variant	HIGH	fhuA	p.Thr744fs
+SRR2584866	175213	GAA	GA	frameshift_variant	HIGH	fhuB	p.Val305fs
+SRR2584866	180502	C	T	upstream_gene_variant	MODIFIER	hemL	
+SRR2584866	184752	C	T	missense_variant	MODERATE	degP	p.Pro343Ser
+SRR2584866	189171	C	T	synonymous_variant	LOW	glnD	p.Leu774Leu
+SRR2584866	191724	C	T	missense_variant	MODERATE	map	p.Ala209Thr
+SRR2584866	197681	CTTTTTTTT	CTTTTTTTTT	upstream_gene_variant	MODIFIER	uppS	
+SRR2584866	213751	A	G	missense_variant	MODERATE	ldcC	p.Thr411Ala
+SRR2584866	216480	C	T	upstream_gene_variant	MODIFIER	yaeQ	
+SRR2584866	228771	CGGGGG	CGGGGGG	upstream_gene_variant	MODIFIER	metI	
+SRR2584866	233686	CTTTTT	CTTTTTT	frameshift_variant	HIGH	yafC	p.Leu41fs
+SRR2584866	235408	T	C	missense_variant	MODERATE	yafE	p.Ser187Pro
+SRR2584866	235496	C	T	upstream_gene_variant	MODIFIER	yafC	
+SRR2584866	241885	G	A	missense_variant	MODERATE	insB-2	p.Arg127Gln
+SRR2584866	241950	T	A	missense_variant	MODERATE	insB-2	p.Ser149Thr
+SRR2584866	247796	T	C	missense_variant	MODERATE	fadE	p.Ser27Gly
+SRR2584866	263235	G	T	missense_variant	MODERATE	insB-3	p.Arg65Ser
+SRR2584866	276145	C	T	synonymous_variant	LOW	yagW	p.Ser285Ser
+SRR2584866	281923	G	T	upstream_gene_variant	MODIFIER	yagW	
+SRR2584866	294206	TGGGGGGG	TGGGGGGGGG	upstream_gene_variant	MODIFIER	ykgA	
+SRR2584866	299195	G	A	synonymous_variant	LOW	betA	p.Gly234Gly
+SRR2584866	306404	C	T	missense_variant	MODERATE	yahB	p.Asp227Asn
+SRR2584866	326689	C	T	missense_variant	MODERATE	prpE	p.Pro445Leu
+SRR2584866	337563	C	T	stop_gained	HIGH	lacZ	p.Trp433*
+SRR2584866	338770	T	C	missense_variant	MODERATE	lacZ	p.His31Arg
+SRR2584866	352369	AGGGGGGGG	AGGGGGGGGG	upstream_gene_variant	MODIFIER	frmB	
+SRR2584866	357611	T	C	upstream_gene_variant	MODIFIER	yaiO	
+SRR2584866	360604	TGGGGGG	TGGGGGGG	frameshift_variant	HIGH	yaiT	p.Ala485fs
+SRR2584866	365047	A	G	missense_variant	MODERATE	sbmA	p.Thr255Ala
+SRR2584866	369026	A	G	upstream_gene_variant	MODIFIER	yaiY	
+SRR2584866	371056	G	T	missense_variant	MODERATE	psiF	p.Ala44Ser
+SRR2584866	373014	C	T	missense_variant	MODERATE	proC	p.Val93Ile
+SRR2584866	376267	G	A	upstream_gene_variant	MODIFIER	proC	
+SRR2584866	377000	T	G	missense_variant	MODERATE	insB-5	p.Met90Leu
+SRR2584866	388160	C	T	synonymous_variant	LOW	brnQ	p.Leu49Leu
+SRR2584866	398061	G	C	missense_variant	MODERATE	secF	p.Gly45Ala
+SRR2584866	412637	C	T	missense_variant	MODERATE	apbA	p.Gly101Ser
+SRR2584866	417363	C	T	missense_variant	MODERATE	ECB_00378	p.Asp13Asn
+SRR2584866	426451	A	G	missense_variant	MODERATE	tig	p.His205Arg
+SRR2584866	429704	TGGGGGGG	TGGGGGGGG	frameshift_variant	HIGH	insL-2	p.Arg362fs
+SRR2584866	430835	C	T	upstream_gene_variant	MODIFIER	insL-2	
+SRR2584866	433359	CTTTTTTT	CTTTTTTTT	upstream_gene_variant	MODIFIER	insL-2	
+SRR2584866	433561	C	T	missense_variant	MODERATE	hupB	p.Ala19Val
+SRR2584866	447290	T	C	upstream_gene_variant	MODIFIER	tesB	
+SRR2584866	448431	A	G	missense_variant	MODERATE	ybaZ	p.Val3Ala
+SRR2584866	449902	C	T	synonymous_variant	LOW	ylaB	p.Val261Val
+SRR2584866	451177	CAAAAAAA	CAAAAAAAA	frameshift_variant	HIGH	ylaC	p.Ala48fs
+SRR2584866	461169	C	G	missense_variant	MODERATE	kefA	p.Ala856Gly
+SRR2584866	462346	C	T	upstream_gene_variant	MODIFIER	acrA	
+SRR2584866	466727	G	A	missense_variant	MODERATE	recR	p.Val86Met
+SRR2584866	473901	CCGC	CCGCGC	frameshift_variant	HIGH	ybaL	p.Ala469fs
+SRR2584866	480856	C	T	upstream_gene_variant	MODIFIER	fsr	
+SRR2584866	488116	A	G	synonymous_variant	LOW	ybbL	p.Leu10Leu
+SRR2584866	491445	C	T	synonymous_variant	LOW	tesA	p.Leu163Leu
+SRR2584866	495557	A	G	missense_variant	MODERATE	rhsD	p.Thr44Ala
+SRR2584866	495902	TGGGGGG	TGGGGGGG	frameshift_variant	HIGH	rhsD	p.Ala161fs
+SRR2584866	500697	C	T	synonymous_variant	LOW	ylbH	p.Asp194Asp
+SRR2584866	511535	A	G	missense_variant	MODERATE	allB	p.Thr75Ala
+SRR2584866	511618	C	T	synonymous_variant	LOW	allB	p.Arg102Arg
+SRR2584866	522180	A	G	missense_variant	MODERATE	ylbF	p.Ser98Gly
+SRR2584866	619368	T	G	missense_variant	MODERATE	insB-8	p.Met90Leu
+SRR2584866	621324	A	G	missense_variant	MODERATE	ahpC	p.Asn110Ser
+SRR2584866	622005	A	G	missense_variant	MODERATE	ahpF	p.Thr68Ala
+SRR2584866	627610	G	A	missense_variant	MODERATE	citT	p.Thr341Ile
+SRR2584866	630279	C	T	synonymous_variant	LOW	citF	p.Pro448Pro
+SRR2584866	631472	C	T	missense_variant	MODERATE	citF	p.Glu51Lys
+SRR2584866	634174	G	A	missense_variant	MODERATE	insB-9	p.Ser108Phe
+SRR2584866	634603	A	G	missense_variant	MODERATE	insA-9	p.Tyr30His
+SRR2584866	635244	C	T	missense_variant	MODERATE	citA	p.Ser141Leu
+SRR2584866	636294	AGGGGG	AGGGGGGG	frameshift_variant	HIGH	citA	p.Val493fs
+SRR2584866	642275	A	G	synonymous_variant	LOW	lipA	p.Arg175Arg
+SRR2584866	648692	C	T	missense_variant	MODERATE	mrdB	p.Arg69His
+SRR2584866	664684	GTTTT	GTTT	upstream_gene_variant	MODIFIER	hscC	
+SRR2584866	668391	C	T	missense_variant	MODERATE	gltI	p.Gly197Ser
+SRR2584866	670500	C	T	missense_variant	MODERATE	ECB_00624	p.Ser356Leu
+SRR2584866	679395	C	T	upstream_gene_variant	MODIFIER	ybeY	
+SRR2584866	680606	G	A	missense_variant	MODERATE	asnB	p.His223Tyr
+SRR2584866	683034	C	T	missense_variant	MODERATE	nagC	p.Arg219His
+SRR2584866	690853	A	G	missense_variant	MODERATE	ybfM	p.Tyr142Cys
+SRR2584866	692880	A	G	upstream_gene_variant	MODIFIER	fur	
+SRR2584866	698396	A	G	synonymous_variant	LOW	ybfGH	p.Ala99Ala
+SRR2584866	703284	C	T	missense_variant	MODERATE	kdpE	p.Gly182Glu
+SRR2584866	703730	C	T	synonymous_variant	LOW	kdpE	p.Thr33Thr
+SRR2584866	706523	C	T	synonymous_variant	LOW	kdpC	p.Ala184Ala
+SRR2584866	708824	GTTTTTTT	GTTTTTT	frameshift_variant	HIGH	kdpB	p.Thr103fs
+SRR2584866	710344	T	C	missense_variant	MODERATE	kdpA	p.Thr162Ala
+SRR2584866	712463	C	T	missense_variant	MODERATE	rhsC	p.Thr203Met
+SRR2584866	713294	A	G	missense_variant	MODERATE	rhsC	p.Asp480Gly
+SRR2584866	721872	C	T	synonymous_variant	LOW	ybgH	p.Ala490Ala
+SRR2584866	722645	T	C	missense_variant	MODERATE	ybgH	p.Lys233Glu
+SRR2584866	723042	C	T	synonymous_variant	LOW	ybgH	p.Pro100Pro
+SRR2584866	723449	T	C	upstream_gene_variant	MODIFIER	ybgH	
+SRR2584866	730596	C	T	missense_variant	MODERATE	ybgQ	p.Val789Ile
+SRR2584866	731936	A	G	missense_variant	MODERATE	ybgQ	p.Val342Ala
+SRR2584866	734488	C	T	missense_variant	MODERATE	gltA	p.Ala258Thr
+SRR2584866	734890	C	T	missense_variant	MODERATE	gltA	p.Ala124Thr
+SRR2584866	735775	C	T	upstream_gene_variant	MODIFIER	ybgQ	
+SRR2584866	746323	C	T	synonymous_variant	LOW	farR	p.Pro145Pro
+SRR2584866	764493	C	T	synonymous_variant	LOW	pnuC	p.Gly233Gly
+SRR2584866	765234	A	G	synonymous_variant	LOW	ybgR	p.Arg73Arg
+SRR2584866	767233	C	T	synonymous_variant	LOW	aroG	p.Ile324Ile
+SRR2584866	767369	C	T	upstream_gene_variant	MODIFIER	ybgR	
+SRR2584866	768258	T	C	upstream_gene_variant	MODIFIER	ybgR	
+SRR2584866	771216	A	G	missense_variant	MODERATE	galT	p.Val148Ala
+SRR2584866	788390	T	C	synonymous_variant	LOW	ECB_00726	p.Gln211Gln
+SRR2584866	804446	C	T	missense_variant	MODERATE	bioC	p.Ala100Val
+SRR2584866	817224	A	G	upstream_gene_variant	MODIFIER	ybhN	
+SRR2584866	817276	C	T	missense_variant	MODERATE	ybhQ	p.Arg8Cys
+SRR2584866	819594	A	G	missense_variant	MODERATE	ybhS	p.Met95Thr
+SRR2584866	821131	A	G	missense_variant	MODERATE	ybhF	p.Val159Ala
+SRR2584866	822389	T	C	missense_variant	MODERATE	ybhG	p.Gln70Arg
+SRR2584866	828156	C	T	missense_variant	MODERATE	ybiB	p.Ala95Val
+SRR2584866	829428	G	A	synonymous_variant	LOW	ybiC	p.Ala151Ala
+SRR2584866	830245	C	T	upstream_gene_variant	MODIFIER	ybiA	
+SRR2584866	830946	TGGGGG	TGGGGGG	frameshift_variant	HIGH	ybiI	p.Ile46fs
+SRR2584866	831556	A	G	missense_variant	MODERATE	ybiX	p.Tyr93His
+SRR2584866	845650	G	A	upstream_gene_variant	MODIFIER	dps	
+SRR2584866	849483	C	T	missense_variant	MODERATE	ybiT	p.Ala299Val
+SRR2584866	863736	T	C	missense_variant	MODERATE	yliC	p.Val73Ala
+SRR2584866	865093	A	G	missense_variant	MODERATE	yliD	p.Thr218Ala
+SRR2584866	878314	T	C	missense_variant	MODERATE	ybjI	p.Thr124Ala
+SRR2584866	879705	C	T	missense_variant	MODERATE	ybjJ	p.Gly63Ser
+SRR2584866	887754	C	T	synonymous_variant	LOW	ECB_00825	p.Asn621Asn
+SRR2584866	888061	C	T	missense_variant	MODERATE	ECB_00825	p.Arg724Cys
+SRR2584866	890217	C	T	missense_variant	MODERATE	ECB_00830	p.Ala109Val
+SRR2584866	894198	C	T	synonymous_variant	LOW	ECB_00833	p.Leu184Leu
+SRR2584866	901822	TGGGGGG	TGGGGGGGG	frameshift_variant	HIGH	ECB_00845	p.Ala460fs
+SRR2584866	904606	C	T	upstream_gene_variant	MODIFIER	tfaE	
+SRR2584866	906793	C	T	upstream_gene_variant	MODIFIER	tfaE	
+SRR2584866	914244	A	G	missense_variant	MODERATE	potI	p.Thr152Ala
+SRR2584866	917183	AGGGGGG	AGGGGGGG	frameshift_variant	HIGH	artJ	p.Phe34fs
+SRR2584866	918446	A	G	missense_variant	MODERATE	artQ	p.Val171Ala
+SRR2584866	920378	T	C	missense_variant	MODERATE	artP	p.Thr22Ala
+SRR2584866	934305	T	C	missense_variant	MODERATE	ybjD	p.Leu376Pro
+SRR2584866	942624	C	T	upstream_gene_variant	MODIFIER	cspD	
+SRR2584866	942702	ACCCCCCC	ACCCCCCCC	upstream_gene_variant	MODIFIER	cspD	
+SRR2584866	942774	AGGGGGGG	AGGGGGGGG	upstream_gene_variant	MODIFIER	cspD	
+SRR2584866	943475	C	T	missense_variant	MODERATE	infA	p.Met9Ile
+SRR2584866	946481	C	T	missense_variant	MODERATE	cydD	p.Ala514Thr
+SRR2584866	958894	C	T	synonymous_variant	LOW	dmsA	p.Arg281Arg
+SRR2584866	976463	C	T	missense_variant	MODERATE	aroA	p.Thr187Met
+SRR2584866	981097	A	G	missense_variant	MODERATE	himD	p.Thr60Ala
+SRR2584866	983049	T	C	synonymous_variant	LOW	ycaI	p.His546His
+SRR2584866	983164	G	A	missense_variant	MODERATE	ycaI	p.Glu585Lys
+SRR2584866	993982	C	T	missense_variant	MODERATE	mukB	p.Arg189Cys
+SRR2584866	997800	C	T	synonymous_variant	LOW	mukB	p.Val1461Val
+SRR2584866	998936	CGGGGGG	CGGGGGGG	frameshift_variant	HIGH	ycbB	p.Pro269fs
+SRR2584866	1001295	A	G	missense_variant	MODERATE	ycbL	p.Asp185Gly
+SRR2584866	1004451	A	G	upstream_gene_variant	MODIFIER	aspC	
+SRR2584866	1007295	G	A	synonymous_variant	LOW	pncB	p.Ala51Ala
+SRR2584866	1012717	C	T	synonymous_variant	LOW	ssuD	p.Val121Val
+SRR2584866	1018106	GAAAAAAAA	GAAAAAAA	frameshift_variant	HIGH	ycbS	p.Asn603fs
+SRR2584866	1019279	A	G	missense_variant	MODERATE	ycbT	p.Thr128Ala
+SRR2584866	1019308	AGGGGGGG	AGGGGGG	frameshift_variant	HIGH	ycbT	p.Asp140fs
+SRR2584866	1021771	GTTTTTTTT	GTTTTTTTTTT	upstream_gene_variant	MODIFIER	pyrD	
+SRR2584866	1026088	A	G	missense_variant	MODERATE	ycbY	p.Asp385Gly
+SRR2584866	1032324	A	G	missense_variant	MODERATE	ymbA	p.Gln108Arg
+SRR2584866	1040240	C	T	synonymous_variant	LOW	yccS	p.Gln245Gln
+SRR2584866	1046822	GAAAAAAAA	GAAAAAAA	frameshift_variant	HIGH	yccW	p.Ser51fs
+SRR2584866	1060067	G	T	missense_variant	MODERATE	yccC	p.Pro412Gln
+SRR2584866	1062285	GCCCCCCC	GCCCCCCCC	frameshift_variant	HIGH	yccZ	p.Leu204fs
+SRR2584866	1062372	C	T	missense_variant	MODERATE	yccZ	p.Val175Ile
+SRR2584866	1063259	A	G	missense_variant	MODERATE	ymcA	p.Val593Ala
+SRR2584866	1065382	G	T	missense_variant	MODERATE	ymcB	p.Pro134Gln
+SRR2584866	1074239	T	C	synonymous_variant	LOW	torR	p.Pro2Pro
+SRR2584866	1082646	A	G	missense_variant	MODERATE	agp	p.Lys260Arg
+SRR2584866	1082799	A	G	missense_variant	MODERATE	agp	p.His311Arg
+SRR2584866	1085185	C	T	synonymous_variant	LOW	ycdG	p.Val313Val
+SRR2584866	1096751	C	T	missense_variant	MODERATE	putP	p.Ala388Val
+SRR2584866	1102367	C	T	downstream_gene_variant	MODIFIER	ycdN	
+SRR2584866	1107611	C	T	missense_variant	MODERATE	ycdS	p.Ala322Thr
+SRR2584866	1110744	G	A	missense_variant	MODERATE	insF-1	p.Ala211Val
+SRR2584866	1113198	A	G	synonymous_variant	LOW	ycdW	p.Ala248Ala
+SRR2584866	1115003	C	G	missense_variant	MODERATE	ycdZ	p.Leu47Val
+SRR2584866	1115942	C	T	synonymous_variant	LOW	csgG	p.Leu104Leu
+SRR2584866	1115970	G	A	missense_variant	MODERATE	csgG	p.Pro95Leu
+SRR2584866	1116271	A	G	upstream_gene_variant	MODIFIER	insF-1	
+SRR2584866	1118258	T	C	upstream_gene_variant	MODIFIER	csgG	
+SRR2584866	1122642	A	G	missense_variant	MODERATE	mdoC	p.Val290Ala
+SRR2584866	1123337	G	A	synonymous_variant	LOW	mdoC	p.Phe58Phe
+SRR2584866	1133570	C	T	missense_variant	MODERATE	yceJ	p.Ala16Thr
+SRR2584866	1141641	A	G	synonymous_variant	LOW	mviM	p.Val88Val
+SRR2584866	1148998	A	G	missense_variant	MODERATE	flgF	p.Asn210Asp
+SRR2584866	1149234	C	T	upstream_gene_variant	MODIFIER	flgN	
+SRR2584866	1149407	A	G	missense_variant	MODERATE	flgG	p.Gln37Arg
+SRR2584866	1149750	C	T	synonymous_variant	LOW	flgG	p.Ile151Ile
+SRR2584866	1152346	C	T	missense_variant	MODERATE	flgJ	p.Ala136Val
+SRR2584866	1152376	C	T	missense_variant	MODERATE	flgJ	p.Pro146Leu
+SRR2584866	1157397	A	G	missense_variant	MODERATE	rne	p.Ser514Pro
+SRR2584866	1166055	TGGGGGG	TGGGGGGG	upstream_gene_variant	MODIFIER	yceF	
+SRR2584866	1166938	C	T	missense_variant	MODERATE	fabF	p.Ala144Val
+SRR2584866	1169251	A	G	missense_variant	MODERATE	yceG	p.Ser191Gly
+SRR2584866	1170638	A	G	missense_variant	MODERATE	holB	p.His103Arg
+SRR2584866	1171113	C	T	synonymous_variant	LOW	holB	p.Gly261Gly
+SRR2584866	1172377	TCCCCCC	TCCCCCCCCC	upstream_gene_variant	MODIFIER	ptsG	
+SRR2584866	1174705	G	A	synonymous_variant	LOW	fhuE	p.Gly472Gly
+SRR2584866	1186699	C	T	missense_variant	MODERATE	mfd	p.Ala621Thr
+SRR2584866	1187366	C	T	synonymous_variant	LOW	mfd	p.Leu398Leu
+SRR2584866	1192913	T	C	synonymous_variant	LOW	ycfW	p.Cys333Cys
+SRR2584866	1193219	A	G	upstream_gene_variant	MODIFIER	mfd	
+SRR2584866	1218136	A	G	synonymous_variant	LOW	ycgG	p.Arg216Arg
+SRR2584866	1227598	C	T	synonymous_variant	LOW	ycgK	p.Leu12Leu
+SRR2584866	1238938	A	G	synonymous_variant	LOW	dadA	p.Pro406Pro
+SRR2584866	1248603	C	T	missense_variant	MODERATE	dhaM	p.Gly221Glu
+SRR2584866	1256283	TCCCCC	TCCCCCC	upstream_gene_variant	MODIFIER	ycgV	
+SRR2584866	1272099	A	G	upstream_gene_variant	MODIFIER	ldrA	
+SRR2584866	1276684	A	G	missense_variant	MODERATE	narX	p.Val362Ala
+SRR2584866	1294860	A	G	synonymous_variant	LOW	adhE	p.Tyr685Tyr
+SRR2584866	1295877	A	G	synonymous_variant	LOW	adhE	p.Ala346Ala
+SRR2584866	1305452	C	T	missense_variant	MODERATE	cls	p.Arg263His
+SRR2584866	1307171	T	C	synonymous_variant	LOW	kch	p.Lys231Lys
+SRR2584866	1322001	A	G	missense_variant	MODERATE	yciO	p.Thr104Ala
+SRR2584866	1324501	C	T	upstream_gene_variant	MODIFIER	trpE	
+SRR2584866	1328687	C	T	synonymous_variant	LOW	sohB	p.Ser328Ser
+SRR2584866	1329354	G	A	upstream_gene_variant	MODIFIER	btuR	
+SRR2584866	1330360	C	T	missense_variant	MODERATE	topA	p.Ala314Val
+SRR2584866	1331794	C	A	missense_variant	MODERATE	topA	p.Thr792Lys
+SRR2584866	1336067	G	A	missense_variant	MODERATE	acnA	p.Gly622Glu
+SRR2584866	1339424	A	G	synonymous_variant	LOW	yciM	p.Glu165Glu
+SRR2584866	1349558	AGGGGGGG	AGGGGGG	upstream_gene_variant	MODIFIER	yciR	
+SRR2584866	1357824	C	T	upstream_gene_variant	MODIFIER	sapC	
+SRR2584866	1364103	C	T	synonymous_variant	LOW	goaG	p.Val62Val
+SRR2584866	1373806	A	G	missense_variant	MODERATE	ycjQ	p.Asp159Gly
+SRR2584866	1374685	G	A	missense_variant	MODERATE	ycjR	p.Gly95Asp
+SRR2584866	1392780	G	A	synonymous_variant	LOW	mppA	p.Ala395Ala
+SRR2584866	1404452	A	G	missense_variant	MODERATE	ydaM	p.Cys172Arg
+SRR2584866	1407377	C	T	stop_gained	HIGH	dbpA	p.Gln233*
+SRR2584866	1414361	C	T	missense_variant	MODERATE	recE	p.Ala66Thr
+SRR2584866	1424975	GCCCCCC	GCCCCCCC	frameshift_variant	HIGH	pinR	p.Ile103fs
+SRR2584866	1425273	T	C	missense_variant	MODERATE	pinR	p.Gln3Arg
+SRR2584866	1426142	A	G	upstream_gene_variant	MODIFIER	pinR	
+SRR2584866	1426401	ATTTTTTTTT	ATTTTTTTT	upstream_gene_variant	MODIFIER	pinR	
+SRR2584866	1428828	CTTTTTTTTT	CTTTTTTTT	upstream_gene_variant	MODIFIER	pinR	
+SRR2584866	1439576	AGGGGG	AGGGGGG	frameshift_variant	HIGH	feaB	p.Ala153fs
+SRR2584866	1465314	G	A	upstream_gene_variant	MODIFIER	hokB	
+SRR2584866	1470490	ATTTTTTTT	ATTTTTTT	frameshift_variant	HIGH	ydcK	p.Asn23fs
+SRR2584866	1494411	T	C	missense_variant	MODERATE	yncE	p.Val332Ala
+SRR2584866	1499286	C	T	synonymous_variant	LOW	ECB_01413	p.Asp401Asp
+SRR2584866	1503556	A	G	missense_variant	MODERATE	rhsE	p.Ser1094Gly
+SRR2584866	1506624	C	T	missense_variant	MODERATE	ydcC	p.Pro83Ser
+SRR2584866	1511178	C	T	missense_variant	MODERATE	narW	p.Gly95Ser
+SRR2584866	1514507	G	A	synonymous_variant	LOW	narZ	p.Ala745Ala
+SRR2584866	1522006	C	T	synonymous_variant	LOW	fdnG	p.Gly152Gly
+SRR2584866	1532269	C	T	synonymous_variant	LOW	yddP	p.Val229Val
+SRR2584866	1533135	A	G	synonymous_variant	LOW	yddQ	p.Gly238Gly
+SRR2584866	1538688	G	A	synonymous_variant	LOW	dos	p.Gly328Gly
+SRR2584866	1545254	C	T	missense_variant	MODERATE	gadB	p.Gly248Asp
+SRR2584866	1554433	A	G	synonymous_variant	LOW	ydeM	p.Cys103Cys
+SRR2584866	1561513	A	G	missense_variant	MODERATE	ydeQ	p.Val58Ala
+SRR2584866	1566509	C	T	upstream_gene_variant	MODIFIER	ydeQ	
+SRR2584866	1583771	T	C	synonymous_variant	LOW	yneK	p.His322His
+SRR2584866	1587505	C	T	stop_gained	HIGH	marA	p.Gln56*
+SRR2584866	1588307	G	A	synonymous_variant	LOW	eamA	p.Ser199Ser
+SRR2584866	1588640	C	T	synonymous_variant	LOW	eamA	p.Leu88Leu
+SRR2584866	1591928	G	A	synonymous_variant	LOW	ydeI	p.Gly112Gly
+SRR2584866	1592323	G	A	upstream_gene_variant	MODIFIER	eamA	
+SRR2584866	1596202	C	T	synonymous_variant	LOW	ydfH	p.Leu29Leu
+SRR2584866	1606062	GCCCCCC	GCCCCCCC	frameshift_variant	HIGH	lomR	p.Ala162fs
+SRR2584866	1607915	ATT	AT	frameshift_variant	HIGH	ECB_01510	p.Asn6fs
+SRR2584866	1608116	G	A	synonymous_variant	LOW	insE-3	p.Gln48Gln
+SRR2584866	1616943	C	T	upstream_gene_variant	MODIFIER	ydfQ-2	
+SRR2584866	1619798	G	A	upstream_gene_variant	MODIFIER	ECB_01523	
+SRR2584866	1621317	C	T	upstream_gene_variant	MODIFIER	ECB_01528	
+SRR2584866	1633588	T	C	synonymous_variant	LOW	speG	p.Gly70Gly
+SRR2584866	1644789	C	T	missense_variant	MODERATE	mlc	p.Arg324His
+SRR2584866	1651844	TCCCCCC	TCCCCCCC	frameshift_variant	HIGH	ydgG	p.Ile249fs
+SRR2584866	1653956	C	T	synonymous_variant	LOW	pntA	p.Ala381Ala
+SRR2584866	1655572	G	A	upstream_gene_variant	MODIFIER	ydgF	
+SRR2584866	1678399	C	T	synonymous_variant	LOW	malY	p.Thr83Thr
+SRR2584866	1684715	G	A	synonymous_variant	LOW	rnfC	p.Ala201Ala
+SRR2584866	1690648	T	C	missense_variant	MODERATE	ydgR	p.Val229Ala
+SRR2584866	1695028	C	T	synonymous_variant	LOW	pdxH	p.Val58Val
+SRR2584866	1695658	C	T	upstream_gene_variant	MODIFIER	pdxY	
+SRR2584866	1699806	CATGATGATGATGAT	CATGATGATGAT	disruptive_inframe_deletion	MODERATE	ydhK	p.Met168del
+SRR2584866	1700108	G	A	stop_gained	HIGH	ydhK	p.Trp265*
+SRR2584866	1704682	CGGGGGG	CGGGGGGG	frameshift_variant	HIGH	nemA	p.Glu280fs
+SRR2584866	1706889	G	A	synonymous_variant	LOW	lhr	p.Leu203Leu
+SRR2584866	1707832	G	A	missense_variant	MODERATE	lhr	p.Ala518Thr
+SRR2584866	1707992	T	C	missense_variant	MODERATE	lhr	p.Val571Ala
+SRR2584866	1714708	T	C	upstream_gene_variant	MODIFIER	ydhD	
+SRR2584866	1717659	C	A	missense_variant	MODERATE	ydhC	p.Ala161Glu
+SRR2584866	1719003	TAAAAAA	TAAAAA	frameshift_variant	HIGH	cfa	p.Lys110fs
+SRR2584866	1722253	T	C	missense_variant	MODERATE	ydhQ	p.Glu381Gly
+SRR2584866	1728925	G	A	missense_variant	MODERATE	ydhW	p.Arg23Trp
+SRR2584866	1733343	G	A	missense_variant	MODERATE	pykF	p.Asp127Asn
+SRR2584866	1733601	G	A	missense_variant	MODERATE	pykF	p.Glu213Lys
+SRR2584866	1735484	G	A	missense_variant	MODERATE	ynhG	p.Ala170Val
+SRR2584866	1736604	G	A	missense_variant	MODERATE	sufS	p.Thr396Ile
+SRR2584866	1742530	G	A	missense_variant	MODERATE	ydiI	p.Arg124Cys
+SRR2584866	1746738	TGGGGGGG	TGGGGGGGG	frameshift_variant	HIGH	ydiK	p.Thr136fs
+SRR2584866	1748882	G	A	upstream_gene_variant	MODIFIER	ydiJ	
+SRR2584866	1750039	T	C	missense_variant	MODERATE	ydiN	p.Tyr88His
+SRR2584866	1750149	C	T	synonymous_variant	LOW	ydiN	p.Pro124Pro
+SRR2584866	1766706	G	A	missense_variant	MODERATE	aroH	p.Arg335His
+SRR2584866	1780813	A	G	upstream_gene_variant	MODIFIER	pheS	
+SRR2584866	1791609	ACCCC	ACCCCC	frameshift_variant	HIGH	katE	p.Val162fs
+SRR2584866	1798872	G	A	missense_variant	MODERATE	celA	p.His5Tyr
+SRR2584866	1805276	C	T	synonymous_variant	LOW	astB	p.Glu83Glu
+SRR2584866	1817707	C	T	missense_variant	MODERATE	ynjE	p.Ala338Val
+SRR2584866	1818501	G	A	missense_variant	MODERATE	ynjF	p.Pro44Leu
+SRR2584866	1822147	CAAAAAAAA	CAAAAAAA	upstream_gene_variant	MODIFIER	ynjF	
+SRR2584866	1822930	A	G	missense_variant	MODERATE	topB	p.Phe420Ser
+SRR2584866	1838393	A	G	missense_variant	MODERATE	ydjL	p.Ser57Pro
+SRR2584866	1851417	GCCCCC	GCCCCCC	upstream_gene_variant	MODIFIER	ECB_01757	
+SRR2584866	1854798	C	T	upstream_gene_variant	MODIFIER	ECB_01757	
+SRR2584866	1858196	TCCCCCCC	TCCCCCCCC	frameshift_variant	HIGH	insL-4	p.Arg362fs
+SRR2584866	1866593	CAAAAAAAA	CAAAAAAA	upstream_gene_variant	MODIFIER	rnd	
+SRR2584866	1876656	C	G	missense_variant	MODERATE	sdaA	p.Asp382Glu
+SRR2584866	1882713	G	A	synonymous_variant	LOW	manZ	p.Ala83Ala
+SRR2584866	1885487	G	A	synonymous_variant	LOW	rrmA	p.Ser51Ser
+SRR2584866	1885847	G	A	synonymous_variant	LOW	cspC	p.Asp56Asp
+SRR2584866	1886285	CTTTTTTT	CTTTTTT	upstream_gene_variant	MODIFIER	rrmA	
+SRR2584866	1889404	G	A	synonymous_variant	LOW	yebQ	p.Leu184Leu
+SRR2584866	1895196	T	C	missense_variant	MODERATE	yebS	p.Val121Ala
+SRR2584866	1900282	T	C	upstream_gene_variant	MODIFIER	yebV	
+SRR2584866	1902731	A	G	missense_variant	MODERATE	yebZ	p.Ile146Thr
+SRR2584866	1910193	G	A	missense_variant	MODERATE	purT	p.Arg246His
+SRR2584866	1917089	T	C	missense_variant	MODERATE	pykA	p.Ser289Pro
+SRR2584866	1936045	T	C	synonymous_variant	LOW	torY	p.Leu286Leu
+SRR2584866	1937932	GCCCCCC	GCCCCCCC	upstream_gene_variant	MODIFIER	torZ	
+SRR2584866	1947570	T	C	missense_variant	MODERATE	cheR	p.Thr189Ala
+SRR2584866	1948732	A	G	synonymous_variant	LOW	tap	p.Ser341Ser
+SRR2584866	1953772	G	A	missense_variant	MODERATE	cheA	p.Ser108Leu
+SRR2584866	1953970	G	A	missense_variant	MODERATE	cheA	p.Ala42Val
+SRR2584866	1960058	C	A	synonymous_variant	LOW	otsB	p.Val108Val
+SRR2584866	1960359	G	A	missense_variant	MODERATE	otsB	p.Thr8Ile
+SRR2584866	1969741	CAAAAAAA	CAAAAAAAA	upstream_gene_variant	MODIFIER	yecJ	
+SRR2584866	1976788	G	A	missense_variant	MODERATE	yedW	p.Thr12Ile
+SRR2584866	1993260	TCCCCCC	TCCCCCCC	frameshift_variant	HIGH	amn	p.Lys70fs
+SRR2584866	1995668	ACCCCCCCC	ACCCCCCC	downstream_gene_variant	MODIFIER	shiA	
+SRR2584866	2007560	GCCCCCCC	GCCCCCC	frameshift_variant	HIGH	ECB_01906	p.Gln127fs
+SRR2584866	2007865	T	C	missense_variant	MODERATE	ECB_01906	p.His25Arg
+SRR2584866	2009215	A	G	upstream_gene_variant	MODIFIER	insD	
+SRR2584866	2012737	T	C	missense_variant	MODERATE	dacD	p.Asp85Gly
+SRR2584866	2017723	TGGGGGGG	TGGGGGGGG	upstream_gene_variant	MODIFIER	dacD	
+SRR2584866	2018664	G	A	missense_variant	MODERATE	yeeY	p.Ala13Val
+SRR2584866	2021697	T	C	missense_variant	MODERATE	hisD	p.Val179Ala
+SRR2584866	2055833	A	G	synonymous_variant	LOW	cpsG	p.Gly88Gly
+SRR2584866	2055878	G	A	synonymous_variant	LOW	cpsG	p.Gly73Gly
+SRR2584866	2055881	A	G	synonymous_variant	LOW	cpsG	p.Ile72Ile
+SRR2584866	2075053	G	A	synonymous_variant	LOW	dcd	p.Thr123Thr
+SRR2584866	2084671	C	T	missense_variant	MODERATE	yegK	p.Ala85Thr
+SRR2584866	2131457	CAAAAAAAAA	CAAAAAAAA	upstream_gene_variant	MODIFIER	gatC	
+SRR2584866	2131844	C	A	missense_variant	MODERATE	fbaB	p.Ala284Ser
+SRR2584866	2132237	C	T	missense_variant	MODERATE	fbaB	p.Val153Met
+SRR2584866	2135132	T	C	synonymous_variant	LOW	yegU	p.Pro303Pro
+SRR2584866	2162780	T	C	synonymous_variant	LOW	yehR	p.Gly120Gly
+SRR2584866	2166182	G	A	synonymous_variant	LOW	yehV	p.Arg40Arg
+SRR2584866	2167011	T	C	synonymous_variant	LOW	yehW	p.Ala221Ala
+SRR2584866	2188152	G	A	synonymous_variant	LOW	mglC	p.Ser280Ser
+SRR2584866	2190388	TCCCCC	TCCCCCC	frameshift_variant	HIGH	mglA	p.Glu47fs
+SRR2584866	2191094	G	A	stop_gained	HIGH	mglB	p.Gln165*
+SRR2584866	2195248	TCCCCCCCCC	TCCCCCCCCCC	frameshift_variant	HIGH	yeiG	p.Arg38fs
+SRR2584866	2196365	T	C	missense_variant	MODERATE	cirA	p.Asn548Ser
+SRR2584866	2197386	C	T	missense_variant	MODERATE	cirA	p.Ala208Thr
+SRR2584866	2198299	A	G	upstream_gene_variant	MODIFIER	yeiB	
+SRR2584866	2200070	G	A	missense_variant	MODERATE	yeiE	p.Arg263Cys
+SRR2584866	2207851	G	A	synonymous_variant	LOW	yeiM	p.Thr224Thr
+SRR2584866	2216447	C	T	missense_variant	MODERATE	yeiW	p.Ala13Thr
+SRR2584866	2221597	G	A	missense_variant	MODERATE	spr	p.Arg144His
+SRR2584866	2222769	G	A	missense_variant	MODERATE	rtn	p.Asp286Asn
+SRR2584866	2230442	G	A	synonymous_variant	LOW	bcr	p.Ile169Ile
+SRR2584866	2235030	C	T	missense_variant	MODERATE	yejK	p.Val36Ile
+SRR2584866	2244525	G	A	synonymous_variant	LOW	ccmF	p.Ala123Ala
+SRR2584866	2247096	TCCCCCCC	TCCCCCCCCCC	conservative_inframe_insertion	MODERATE	ccmA	p.Gln177_Gly178insGly
+SRR2584866	2248449	G	A	missense_variant	MODERATE	napB	p.His87Tyr
+SRR2584866	2265986	G	A	synonymous_variant	LOW	rcsC	p.Ser181Ser
+SRR2584866	2269443	TAAAA	TAAA	frameshift_variant	HIGH	atoC	p.Glu295fs
+SRR2584866	2271283	A	G	missense_variant	MODERATE	atoA	p.Thr159Ala
+SRR2584866	2275388	G	A	synonymous_variant	LOW	yfaQ	p.Ser370Ser
+SRR2584866	2277269	C	T	synonymous_variant	LOW	yfaS	p.Leu1278Leu
+SRR2584866	2283856	A	G	synonymous_variant	LOW	gyrA	p.Arg755Arg
+SRR2584866	2288549	A	G	missense_variant	MODERATE	yfaL	p.Leu774Pro
+SRR2584866	2288867	GCCCCC	GCCCCCC	frameshift_variant	HIGH	yfaL	p.Ala668fs
+SRR2584866	2290361	C	T	missense_variant	MODERATE	yfaL	p.Gly170Asp
+SRR2584866	2293568	G	A	synonymous_variant	LOW	nrdA	p.Leu668Leu
+SRR2584866	2299913	GTT	GTTT	frameshift_variant	HIGH	glpA	p.Arg188fs
+SRR2584866	2304987	G	T	synonymous_variant	LOW	yfaU	p.Ala124Ala
+SRR2584866	2316485	C	T	missense_variant	MODERATE	yfbG	p.Thr645Met
+SRR2584866	2319260	G	A	missense_variant	MODERATE	yfbW	p.Gly64Asp
+SRR2584866	2321769	G	A	missense_variant	MODERATE	menC	p.Pro236Leu
+SRR2584866	2333538	AT	ATT	downstream_gene_variant	MODIFIER	elaC	
+SRR2584866	2346387	C	T	synonymous_variant	LOW	nuoC	p.Thr354Thr
+SRR2584866	2348395	G	A	missense_variant	MODERATE	nuoA	p.Thr90Ile
+SRR2584866	2351655	T	C	synonymous_variant	LOW	yfbQ	p.Arg168Arg
+SRR2584866	2358817	G	A	missense_variant	MODERATE	pta	p.Gly160Asp
+SRR2584866	2363952	G	A	synonymous_variant	LOW	yfcF	p.Ser42Ser
+SRR2584866	2373908	CAAAAAA	CAAAAAAA	frameshift_variant	HIGH	cvpA	p.Asp150fs
+SRR2584866	2374708	G	A	missense_variant	MODERATE	dedD	p.Pro190Leu
+SRR2584866	2379466	T	C	missense_variant	MODERATE	usg	p.Glu259Gly
+SRR2584866	2389645	G	A	missense_variant	MODERATE	mepA	p.Ala111Val
+SRR2584866	2389878	G	T	missense_variant	MODERATE	mepA	p.Ser33Arg
+SRR2584866	2393070	A	G	synonymous_variant	LOW	yfcO	p.Gly201Gly
+SRR2584866	2401038	GTTTTTT	GTTTTTTT	frameshift_variant	HIGH	yfcX	p.Gln596fs
+SRR2584866	2406239	G	A	missense_variant	MODERATE	fadL	p.Glu426Lys
+SRR2584866	2406546	ACCCCCCC	ACCCCCCCC	upstream_gene_variant	MODIFIER	yfcX	
+SRR2584866	2407948	A	T	missense_variant	MODERATE	insB-18	p.Cys5Ser
+SRR2584866	2412327	C	T	missense_variant	MODERATE	dsdX	p.Ala85Val
+SRR2584866	2412783	T	C	missense_variant	MODERATE	dsdX	p.Leu237Pro
+SRR2584866	2424819	A	G	synonymous_variant	LOW	yfdU	p.Ser453Ser
+SRR2584866	2427998	T	C	missense_variant	MODERATE	yfdX	p.Asn210Ser
+SRR2584866	2430565	G	A	missense_variant	MODERATE	ddg	p.Gly233Ser
+SRR2584866	2433061	G	A	missense_variant	MODERATE	ypdA	p.Ala56Thr
+SRR2584866	2440555	A	G	synonymous_variant	LOW	ypdF	p.Ser101Ser
+SRR2584866	2445090	GCCCCCCC	GCCCCCC	frameshift_variant	HIGH	yfeO	p.His415fs
+SRR2584866	2446984	A	C	upstream_gene_variant	MODIFIER	ypdG	
+SRR2584866	2450517	G	A	synonymous_variant	LOW	yfeA	p.Val64Val
+SRR2584866	2452375	G	A	missense_variant	MODERATE	gltX	p.Arg392Cys
+SRR2584866	2457654	G	A	missense_variant	MODERATE	ligA	p.Arg417Cys
+SRR2584866	2483043	G	A	missense_variant	MODERATE	yffI	p.Arg69Cys
+SRR2584866	2484358	T	C	synonymous_variant	LOW	eutC	p.Ala153Ala
+SRR2584866	2484978	G	A	synonymous_variant	LOW	eutB	p.Thr407Thr
+SRR2584866	2491484	G	A	missense_variant	MODERATE	eutE	p.Pro366Leu
+SRR2584866	2493004	G	A	synonymous_variant	LOW	cchA	p.Gly92Gly
+SRR2584866	2493247	GCCCC	GCCCCC	frameshift_variant	HIGH	cchA	p.Leu12fs
+SRR2584866	2493463	G	A	missense_variant	MODERATE	eutI	p.Pro291Leu
+SRR2584866	2499317	C	T	upstream_gene_variant	MODIFIER	eutI	
+SRR2584866	2517303	G	A	missense_variant	MODERATE	ypfJ	p.Ala88Val
+SRR2584866	2523314	G	A	synonymous_variant	LOW	hyfB	p.Gly223Gly
+SRR2584866	2524481	G	A	synonymous_variant	LOW	hyfB	p.Ala612Ala
+SRR2584866	2540524	T	C	missense_variant	MODERATE	uraA	p.Thr153Ala
+SRR2584866	2542070	G	A	synonymous_variant	LOW	purM	p.Ala18Ala
+SRR2584866	2545772	T	C	missense_variant	MODERATE	ppk	p.Val637Ala
+SRR2584866	2558409	G	A	missense_variant	MODERATE	yfgL	p.Arg355Cys
+SRR2584866	2567577	A	G	missense_variant	MODERATE	pbpC	p.Tyr190His
+SRR2584866	2569859	A	G	missense_variant	MODERATE	yfhM	p.Leu1083Pro
+SRR2584866	2570083	G	A	synonymous_variant	LOW	yfhM	p.Phe1008Phe
+SRR2584866	2576255	G	A	missense_variant	MODERATE	pepB	p.Ala308Val
+SRR2584866	2578814	G	A	missense_variant	MODERATE	hscA	p.Ala274Val
+SRR2584866	2583071	G	A	upstream_gene_variant	MODIFIER	hscA	
+SRR2584866	2585563	G	A	missense_variant	MODERATE	yfhR	p.Gly168Arg
+SRR2584866	2590715	G	A	missense_variant	MODERATE	hcaE	p.Gly329Ser
+SRR2584866	2594448	T	C	missense_variant	MODERATE	yphA	p.Ile159Thr
+SRR2584866	2597401	G	T	missense_variant	MODERATE	yphD	p.Leu42Met
+SRR2584866	2598446	G	A	synonymous_variant	LOW	yphE	p.Val205Val
+SRR2584866	2598869	G	A	synonymous_variant	LOW	yphE	p.Ser64Ser
+SRR2584866	2603140	G	A	missense_variant	MODERATE	yphG	p.Ala102Val
+SRR2584866	2607090	G	A	missense_variant	MODERATE	hmpA	p.Gly186Glu
+SRR2584866	2611312	CT	C	frameshift_variant	HIGH	yfhK	p.Gln162fs
+SRR2584866	2616295	AGGGGGGG	AGGGGGGGG	upstream_gene_variant	MODIFIER	yfhK	
+SRR2584866	2616662	A	G	upstream_gene_variant	MODIFIER	yfhK	
+SRR2584866	2616778	G	A	upstream_gene_variant	MODIFIER	yfhK	
+SRR2584866	2618472	G	T	missense_variant	MODERATE	insB-19	p.Arg65Ser
+SRR2584866	2629794	T	C	missense_variant	MODERATE	rseB	p.Thr152Ala
+SRR2584866	2639449	G	A	synonymous_variant	LOW	yfiF	p.Ser191Ser
+SRR2584866	2647160	GCCCCC	GCCCCCC	frameshift_variant	HIGH	kgtP	p.Ala27fs
+SRR2584866	2654896	G	A	missense_variant	MODERATE	clpB	p.Pro229Leu
+SRR2584866	2655111	T	C	synonymous_variant	LOW	clpB	p.Gln157Gln
+SRR2584866	2658918	T	C	upstream_gene_variant	MODIFIER	clpB	
+SRR2584866	2659827	T	C	missense_variant	MODERATE	pheA	p.Trp226Arg
+SRR2584866	2663511	T	C	missense_variant	MODERATE	yfiR	p.Leu77Pro
+SRR2584866	2664660	A	C	missense_variant	MODERATE	yfiN	p.Lys291Gln
+SRR2584866	2665639	A	T	missense_variant	MODERATE	rplS	p.Leu100Gln
+SRR2584866	2667428	A	T	missense_variant	MODERATE	rpsP	p.Asp55Glu
+SRR2584866	2674244	G	A	synonymous_variant	LOW	recN	p.Ala385Ala
+SRR2584866	2693113	GTTCTTCTTCTTC	GTTCTTCTTC	conservative_inframe_deletion	MODERATE	stpA	p.Glu42del
+SRR2584866	2697224	T	C	synonymous_variant	LOW	nrdE	p.Ala375Ala
+SRR2584866	2701601	C	T	synonymous_variant	LOW	proW	p.Val280Val
+SRR2584866	2703592	G	A	missense_variant	MODERATE	ygaXY	p.Gly142Asp
+SRR2584866	2706032	G	A	missense_variant	MODERATE	emrR	p.Cys135Tyr
+SRR2584866	2709839	T	C	missense_variant	MODERATE	gshA	p.Asp487Gly
+SRR2584866	2716283	G	C	synonymous_variant	LOW	alaS	p.Gly196Gly
+SRR2584866	2723460	C	T	upstream_gene_variant	MODIFIER	recA	
+SRR2584866	2724782	T	C	missense_variant	MODERATE	gutQ	p.Ile37Thr
+SRR2584866	2726933	G	A	missense_variant	MODERATE	ygaA	p.His73Tyr
+SRR2584866	2729399	G	A	missense_variant	MODERATE	ygbD	p.Glu210Lys
+SRR2584866	2740297	G	A	synonymous_variant	LOW	hycE	p.Thr345Thr
+SRR2584866	2747391	G	A	synonymous_variant	LOW	hypD	p.Ala132Ala
+SRR2584866	2749219	G	A	missense_variant	MODERATE	fhlA	p.Asp8Asn
+SRR2584866	2753451	G	A	missense_variant	MODERATE	mutS	p.Arg500His
+SRR2584866	2753768	C	T	stop_gained	HIGH	mutS	p.Gln606*
+SRR2584866	2769294	T	C	synonymous_variant	LOW	cysN	p.Glu329Glu
+SRR2584866	2769581	T	C	missense_variant	MODERATE	cysN	p.Thr234Ala
+SRR2584866	2771282	G	A	upstream_gene_variant	MODIFIER	ispF	
+SRR2584866	2773986	TCCCCCCC	TCCCCCCCC	frameshift_variant	HIGH	insL-5	p.Arg362fs
+SRR2584866	2780858	A	G	missense_variant	MODERATE	ygcM	p.Thr49Ala
+SRR2584866	2781436	G	A	missense_variant	MODERATE	ygcN	p.Gly94Ser
+SRR2584866	2781587	T	C	missense_variant	MODERATE	ygcN	p.Ile144Thr
+SRR2584866	2787379	T	C	synonymous_variant	LOW	ygcU	p.Ala180Ala
+SRR2584866	2788797	CAAAAAAAAA	CAAAAAAAAAA	upstream_gene_variant	MODIFIER	ygcQ	
+SRR2584866	2789588	A	G	missense_variant	MODERATE	yqcE	p.Asp166Gly
+SRR2584866	2790151	A	G	missense_variant	MODERATE	yqcE	p.Thr354Ala
+SRR2584866	2790343	G	A	missense_variant	MODERATE	yqcE	p.Ala418Thr
+SRR2584866	2812552	G	A	synonymous_variant	LOW	yqcB	p.Asp54Asp
+SRR2584866	2812878	C	T	synonymous_variant	LOW	yqcC	p.Leu55Leu
+SRR2584866	2820506	A	G	missense_variant	MODERATE	xni	p.Ser205Gly
+SRR2584866	2824735	TCCCCCC	TCCCCCCC	frameshift_variant	HIGH	ECB_02649	p.Asp495fs
+SRR2584866	2828591	T	C	synonymous_variant	LOW	ECB_02652	p.Glu381Glu
+SRR2584866	2830053	C	T	upstream_gene_variant	MODIFIER	ECB_02649	
+SRR2584866	2843036	G	A	synonymous_variant	LOW	amiC	p.Gly198Gly
+SRR2584866	2853806	A	G	missense_variant	MODERATE	recC	p.Val1081Ala
+SRR2584866	2867523	GCCCCCC	GCCCCCCC	frameshift_variant	HIGH	ygeD	p.Phe321fs
+SRR2584866	2870212	T	C	synonymous_variant	LOW	aas	p.Glu141Glu
+SRR2584866	2923043	G	A	missense_variant	MODERATE	recJ	p.Arg273Cys
+SRR2584866	2932058	C	T	synonymous_variant	LOW	gcvP	p.Ala912Ala
+SRR2584866	2935321	T	C	upstream_gene_variant	MODIFIER	ygfF	
+SRR2584866	2937844	G	A	synonymous_variant	LOW	visC	p.Ala75Ala
+SRR2584866	2937968	T	C	missense_variant	MODERATE	visC	p.Gln34Arg
+SRR2584866	2938800	A	G	missense_variant	MODERATE	ubiH	p.Val157Ala
+SRR2584866	2957538	G	A	missense_variant	MODERATE	pgk	p.Ala279Val
+SRR2584866	2959717	G	A	upstream_gene_variant	MODIFIER	yggB	
+SRR2584866	2977018	G	A	missense_variant	MODERATE	yggJ	p.Gly45Asp
+SRR2584866	2989622	GAA	GA	frameshift_variant	HIGH	mutY	p.Gly318fs
+SRR2584866	2999330	G	A	upstream_gene_variant	MODIFIER	speC	
+SRR2584866	3001543	T	C	synonymous_variant	LOW	flu	p.Gly660Gly
+SRR2584866	3003744	C	T	missense_variant	MODERATE	yeeR	p.Ser405Phe
+SRR2584866	3036875	G	A	synonymous_variant	LOW	ECB_02837	p.Ser20Ser
+SRR2584866	3037295	A	G	missense_variant	MODERATE	ECB_02838	p.Leu567Pro
+SRR2584866	3038245	T	C	synonymous_variant	LOW	ECB_02838	p.Glu250Glu
+SRR2584866	3045831	G	A	missense_variant	MODERATE	yghJ	p.Pro58Leu
+SRR2584866	3050407	G	A	synonymous_variant	LOW	glcB	p.Arg97Arg
+SRR2584866	3051321	G	A	missense_variant	MODERATE	glcF	p.Ala344Val
+SRR2584866	3052305	AGCGCGCGCGCG	AGCGCGCGCG	frameshift_variant	HIGH	glcF	p.Leu16fs
+SRR2584866	3054123	A	G	missense_variant	MODERATE	glcD	p.Leu264Pro
+SRR2584866	3055043	T	C	upstream_gene_variant	MODIFIER	glcB	
+SRR2584866	3058629	T	C	synonymous_variant	LOW	ECB_02851	p.Gly395Gly
+SRR2584866	3061822	T	C	synonymous_variant	LOW	ECB_02855	p.Gln304Gln
+SRR2584866	3061923	T	C	missense_variant	MODERATE	ECB_02855	p.Thr271Ala
+SRR2584866	3069644	T	C	missense_variant	MODERATE	pitB	p.His272Arg
+SRR2584866	3072845	T	C	missense_variant	MODERATE	yghU	p.Val11Ala
+SRR2584866	3079331	G	A	upstream_gene_variant	MODIFIER	hybF	
+SRR2584866	3088148	G	A	synonymous_variant	LOW	yghB	p.Leu138Leu
+SRR2584866	3088253	T	C	synonymous_variant	LOW	yghB	p.Tyr173Tyr
+SRR2584866	3088370	TAAAAAAAAA	TAAAAAAAA	frameshift_variant	HIGH	yghB	p.Lys215fs
+SRR2584866	3091899	A	G	synonymous_variant	LOW	yqhG	p.Glu26Glu
+SRR2584866	3098931	C	A	synonymous_variant	LOW	parC	p.Ser405Ser
+SRR2584866	3104029	G	A	missense_variant	MODERATE	ygiX	p.Met10Ile
+SRR2584866	3105821	G	A	missense_variant	MODERATE	ygiY	p.Gly389Asp
+SRR2584866	3111675	GCCCCCC	GCCCCCCC	frameshift_variant	HIGH	yqiE	p.Thr137fs
+SRR2584866	3112821	G	A	missense_variant	MODERATE	tolC	p.Ala179Thr
+SRR2584866	3115240	A	G	synonymous_variant	LOW	ygiC	p.Lys216Lys
+SRR2584866	3115913	G	A	missense_variant	MODERATE	ygiD	p.Pro232Ser
+SRR2584866	3117097	G	A	missense_variant	MODERATE	ygiE	p.Ala126Thr
+SRR2584866	3117473	T	A	missense_variant	MODERATE	ygiE	p.Leu251Gln
+SRR2584866	3127663	C	T	upstream_gene_variant	MODIFIER	glgS	
+SRR2584866	3130508	G	A	synonymous_variant	LOW	glnE	p.Ala656Ala
+SRR2584866	3132910	G	A	missense_variant	MODERATE	ygiF	p.Ala297Val
+SRR2584866	3135301	T	C	missense_variant	MODERATE	cca	p.Phe193Leu
+SRR2584866	3136451	A	G	missense_variant	MODERATE	uppP	p.Leu166Pro
+SRR2584866	3139252	C	A	upstream_gene_variant	MODIFIER	uppP	
+SRR2584866	3145072	T	C	synonymous_variant	LOW	dnaG	p.Ser383Ser
+SRR2584866	3150088	A	G	missense_variant	MODERATE	yqjI	p.Lys165Glu
+SRR2584866	3153250	G	A	missense_variant	MODERATE	ygjG	p.Ala323Thr
+SRR2584866	3153751	G	A	missense_variant	MODERATE	ygjH	p.Ala105Val
+SRR2584866	3153996	T	C	synonymous_variant	LOW	ygjH	p.Lys23Lys
+SRR2584866	3174372	G	A	missense_variant	MODERATE	ygjV	p.Ala136Val
+SRR2584866	3199162	T	C	stop_lost&splice_region_variant	HIGH	tdcA	p.Ter313Trpext*?
+SRR2584866	3206530	T	C	missense_variant	MODERATE	garP	p.Asp436Gly
+SRR2584866	3215725	A	G	start_lost	HIGH	agaA	p.Met1?
+SRR2584866	3216436	T	C	missense_variant	MODERATE	agaA	p.Trp238Arg
+SRR2584866	3240003	T	C	missense_variant	MODERATE	mtr	p.Tyr350Cys
+SRR2584866	3240040	GCCCCCCC	GCCCCCC	frameshift_variant	HIGH	mtr	p.Leu338fs
+SRR2584866	3247026	T	C	upstream_gene_variant	MODIFIER	deaD	
+SRR2584866	3248428	CAAAAAA	CAAAAA	upstream_gene_variant	MODIFIER	nlpI	
+SRR2584866	3259432	A	G	synonymous_variant	LOW	folP	p.Gly238Gly
+SRR2584866	3260564	GTTTCGCTTTCGCT	GTTTCGCT	conservative_inframe_deletion	MODERATE	hflB	p.Ala532_Lys533del
+SRR2584866	3264188	C	T	upstream_gene_variant	MODIFIER	glmM	
+SRR2584866	3267036	T	C	missense_variant	MODERATE	yhbE	p.Thr312Ala
+SRR2584866	3269750	A	G	synonymous_variant	LOW	ispB	p.Glu269Glu
+SRR2584866	3272579	G	A	missense_variant	MODERATE	yrbC	p.Thr183Met
+SRR2584866	3272938	T	C	synonymous_variant	LOW	yrbC	p.Glu63Glu
+SRR2584866	3282260	T	C	missense_variant	MODERATE	ptsN	p.Tyr150His
+SRR2584866	3286879	T	C	missense_variant	MODERATE	arcB	p.His461Arg
+SRR2584866	3288025	T	A	missense_variant	MODERATE	arcB	p.Gln79Leu
+SRR2584866	3289930	T	C	missense_variant	MODERATE	gltB	p.Phe22Leu
+SRR2584866	3290802	T	C	synonymous_variant	LOW	gltB	p.Ser312Ser
+SRR2584866	3297368	C	T	missense_variant	MODERATE	yhcH	p.Met3Ile
+SRR2584866	3298558	C	T	missense_variant	MODERATE	nanE	p.Gly126Asp
+SRR2584866	3313854	A	G	missense_variant	MODERATE	yhcO	p.Leu58Pro
+SRR2584866	3316561	T	C	missense_variant	MODERATE	yhcQ	p.Thr155Ala
+SRR2584866	3317082	G	A	synonymous_variant	LOW	yhcR	p.Asn51Asn
+SRR2584866	3322942	T	C	missense_variant	MODERATE	yhdP	p.Lys403Arg
+SRR2584866	3333272	A	G	upstream_gene_variant	MODIFIER	mreB	
+SRR2584866	3339313	A	C	missense_variant	MODERATE	fis	p.Tyr51Ser
+SRR2584866	3339654	C	T	synonymous_variant	LOW	yhdJ	p.Ile37Ile
+SRR2584866	3344290	T	C	missense_variant	MODERATE	acrF	p.Met456Thr
+SRR2584866	3345160	A	G	missense_variant	MODERATE	acrF	p.Asn746Ser
+SRR2584866	3351577	A	G	downstream_gene_variant	MODIFIER	yhdW	
+SRR2584866	3360621	T	C	missense_variant	MODERATE	smf	p.Asn282Ser
+SRR2584866	3360893	GCCCCCC	GCCCCCCC	frameshift_variant	HIGH	smf	p.Ala192fs
+SRR2584866	3373583	C	T	missense_variant	MODERATE	rplF	p.Glu155Lys
+SRR2584866	3379886	G	A	synonymous_variant	LOW	rplD	p.Arg102Arg
+SRR2584866	3384702	GCCCCCC	GCCCCCCCCC	disruptive_inframe_insertion	MODERATE	gspD	p.Pro142dup
+SRR2584866	3387944	G	A	missense_variant	MODERATE	gspF	p.Ala75Thr
+SRR2584866	3395533	A	G	synonymous_variant	LOW	chiA	p.Thr742Thr
+SRR2584866	3401754	C	A	missense_variant	MODERATE	rpsG	p.Arg78Leu
+SRR2584866	3402257	G	A	synonymous_variant	LOW	rpsL	p.Ile67Ile
+SRR2584866	3404346	GAAAAAAAA	GAAAAAAA	upstream_gene_variant	MODIFIER	fusA	
+SRR2584866	3410836	G	A	missense_variant	MODERATE	yheS	p.Arg548His
+SRR2584866	3411327	G	A	missense_variant	MODERATE	yheT	p.Arg74His
+SRR2584866	3411987	TCCCCCC	TCCCCCCC	frameshift_variant	HIGH	yheT	p.Gln297fs
+SRR2584866	3430620	C	T	missense_variant	MODERATE	frlC	p.Arg126Trp
+SRR2584866	3431058	C	T	missense_variant	MODERATE	frlC	p.Pro272Ser
+SRR2584866	3436387	T	C	upstream_gene_variant	MODIFIER	insB-23	
+SRR2584866	3441172	A	G	upstream_gene_variant	MODIFIER	yhfU	
+SRR2584866	3442743	G	A	missense_variant	MODERATE	gph	p.Thr110Met
+SRR2584866	3453758	G	A	missense_variant	MODERATE	mrcA	p.Val736Met
+SRR2584866	3459613	A	T	missense_variant	MODERATE	yhgE	p.Ile504Asn
+SRR2584866	3463900	C	T	missense_variant	MODERATE	envZ	p.Arg218His
+SRR2584866	3465205	G	T	missense_variant	MODERATE	ompR	p.Arg22Ser
+SRR2584866	3474014	T	C	synonymous_variant	LOW	yhgH	p.Arg156Arg
+SRR2584866	3480466	C	T	stop_gained	HIGH	malP	p.Trp203*
+SRR2584866	3481820	A	G	missense_variant	MODERATE	malT	p.Thr46Ala
+SRR2584866	3483302	G	A	missense_variant	MODERATE	malT	p.Ala540Thr
+SRR2584866	3484278	C	A	missense_variant	MODERATE	malT	p.Thr865Asn
+SRR2584866	3485103	G	A	missense_variant	MODERATE	rtcA	p.Ser116Leu
+SRR2584866	3488669	A	C	missense_variant	MODERATE	glpR	p.Ser180Ala
+SRR2584866	3491881	G	A	missense_variant	MODERATE	glpD	p.Ser423Asn
+SRR2584866	3499794	A	G	missense_variant	MODERATE	glgC	p.Leu337Pro
+SRR2584866	3500884	A	G	synonymous_variant	LOW	glgX	p.Ile630Ile
+SRR2584866	3507565	T	C	missense_variant	MODERATE	gntU	p.Lys317Arg
+SRR2584866	3516348	C	T	synonymous_variant	LOW	ggt	p.Ala384Ala
+SRR2584866	3536603	G	A	synonymous_variant	LOW	yhhN	p.Val55Val
+SRR2584866	3541351	T	C	synonymous_variant	LOW	yhhS	p.Gly357Gly
+SRR2584866	3549957	A	G	synonymous_variant	LOW	rhsB	p.Val26Val
+SRR2584866	3549960	T	C	synonymous_variant	LOW	rhsB	p.Arg27Arg
+SRR2584866	3550005	G	A	synonymous_variant	LOW	rhsB	p.Gly42Gly
+SRR2584866	3550032	G	C	synonymous_variant	LOW	rhsB	p.Pro51Pro
+SRR2584866	3550071	C	T	synonymous_variant	LOW	rhsB	p.Ile64Ile
+SRR2584866	3550082	C	G	missense_variant	MODERATE	rhsB	p.Ala68Gly
+SRR2584866	3552946	G	C	missense_variant	MODERATE	rhsB	p.Glu1023Gln
+SRR2584866	3553108	A	G	missense_variant	MODERATE	rhsB	p.Thr1077Ala
+SRR2584866	3553110	C	G	synonymous_variant	LOW	rhsB	p.Thr1077Thr
+SRR2584866	3553254	T	C	synonymous_variant	LOW	rhsB	p.Thr1125Thr
+SRR2584866	3559835	A	G	missense_variant	MODERATE	yhiH	p.Leu131Pro
+SRR2584866	3573006	G	A	synonymous_variant	LOW	yhiP	p.Thr485Thr
+SRR2584866	3573640	G	A	synonymous_variant	LOW	yhiQ	p.Gly61Gly
+SRR2584866	3575602	G	A	missense_variant	MODERATE	prlC	p.Pro91Ser
+SRR2584866	3598029	GCCCCCC	GCCCCCCC	frameshift_variant	HIGH	yhjA	p.Val218fs
+SRR2584866	3602703	G	A	synonymous_variant	LOW	yhjC	p.Pro290Pro
+SRR2584866	3612959	C	T	upstream_gene_variant	MODIFIER	yhjH	
+SRR2584866	3613010	G	A	upstream_gene_variant	MODIFIER	yhjH	
+SRR2584866	3616490	C	T	missense_variant	MODERATE	bcsC	p.Asp726Asn
+SRR2584866	3635762	T	C	missense_variant	MODERATE	dppB	p.Thr163Ala
+SRR2584866	3651129	G	A	upstream_gene_variant	MODIFIER	bisC	
+SRR2584866	3660304	T	C	missense_variant	MODERATE	xylA	p.Asp307Gly
+SRR2584866	3675292	G	A	synonymous_variant	LOW	yiaN	p.Leu11Leu
+SRR2584866	3686883	A	G	missense_variant	MODERATE	yiaU	p.Thr67Ala
+SRR2584866	3688320	G	A	missense_variant	MODERATE	yiaV	p.Pro158Leu
+SRR2584866	3693509	T	C	missense_variant	MODERATE	selB	p.Lys349Arg
+SRR2584866	3715587	TGGGGGG	TGGGGGGG	frameshift_variant	HIGH	ECB_03460	p.Gly869fs
+SRR2584866	3754155	CAAAAAAAA	CAAAAAAA	upstream_gene_variant	MODIFIER	mutM	
+SRR2584866	3758443	C	T	missense_variant	MODERATE	yicF	p.Gly362Asp
+SRR2584866	3771026	T	C	synonymous_variant	LOW	yicH	p.Leu510Leu
+SRR2584866	3790391	T	C	synonymous_variant	LOW	ECB_03531	p.Asn717Asn
+SRR2584866	3793199	C	T	missense_variant	MODERATE	insI	p.Thr39Ile
+SRR2584866	3800073	A	G	upstream_gene_variant	MODIFIER	nlpA	
+SRR2584866	3814755	G	A	synonymous_variant	LOW	emrD	p.Thr301Thr
+SRR2584866	3817441	G	A	missense_variant	MODERATE	yidJ	p.Ala299Val
+SRR2584866	3818588	C	T	synonymous_variant	LOW	yidK	p.Pro487Pro
+SRR2584866	3819257	G	A	synonymous_variant	LOW	yidK	p.Gly264Gly
+SRR2584866	3822371	G	A	synonymous_variant	LOW	glvG	p.Ile19Ile
+SRR2584866	3827368	A	G	upstream_gene_variant	MODIFIER	glvG	
+SRR2584866	3837268	G	A	synonymous_variant	LOW	yidA	p.Leu16Leu
+SRR2584866	3841457	G	A	synonymous_variant	LOW	recF	p.Ala42Ala
+SRR2584866	3845230	C	T	synonymous_variant	LOW	yidD	p.Val18Val
+SRR2584866	3850177	GA	G	frameshift_variant	HIGH	tnaA	p.Asp363fs
+SRR2584866	3862134	G	A	synonymous_variant	LOW	yieC	p.Gly152Gly
+SRR2584866	3864940	G	A	synonymous_variant	LOW	bglF	p.Gly342Gly
+SRR2584866	3865084	G	A	synonymous_variant	LOW	bglF	p.Gly294Gly
+SRR2584866	3866570	T	C	missense_variant	MODERATE	bglG	p.Asp122Gly
+SRR2584866	3867544	A	G	synonymous_variant	LOW	phoU	p.His134His
+SRR2584866	3869813	G	A	missense_variant	MODERATE	pstC	p.Ala318Val
+SRR2584866	3872302	G	A	missense_variant	MODERATE	glmS	p.Thr578Ile
+SRR2584866	3874844	G	A	synonymous_variant	LOW	glmU	p.Ser241Ser
+SRR2584866	3876298	T	C	missense_variant	MODERATE	atpC	p.Gln14Arg
+SRR2584866	3876316	T	C	missense_variant	MODERATE	atpC	p.Asp8Gly
+SRR2584866	3881184	T	C	missense_variant	MODERATE	atpF	p.Tyr24Cys
+SRR2584866	3882675	G	C	synonymous_variant	LOW	atpI	p.Gly44Gly
+SRR2584866	3887330	C	T	missense_variant	MODERATE	asnC	p.Gly12Asp
+SRR2584866	3887630	C	T	missense_variant	MODERATE	asnA	p.Arg39Cys
+SRR2584866	3889768	A	G	missense_variant	MODERATE	yieM	p.Val66Ala
+SRR2584866	3891537	AGGGGGGG	AGGGGG	upstream_gene_variant	MODIFIER	mioC	
+SRR2584866	3892335	C	T	missense_variant	MODERATE	kup	p.Ala220Val
+SRR2584866	3893548	CCA	C	upstream_gene_variant	MODIFIER	yieM	
+SRR2584866	3901455	A	AC	frameshift_variant	HIGH	yieO	p.Leu322fs
+SRR2584866	3903461	G	A	upstream_gene_variant	MODIFIER	yieO	
+SRR2584866	3903693	G	A	upstream_gene_variant	MODIFIER	yieO	
+SRR2584866	3903704	C	T	upstream_gene_variant	MODIFIER	yieO	
+SRR2584866	3903824	A	C	upstream_gene_variant	MODIFIER	yieO	
+SRR2584866	3909807	G	T	upstream_gene_variant	MODIFIER	hdfR	
+SRR2584866	3911965	ATTTTTTT	ATTTTTT	upstream_gene_variant	MODIFIER	hdfR	
+SRR2584866	3920984	C	T	missense_variant	MODERATE	ilvC	p.Arg405Cys
+SRR2584866	3945856	C	T	synonymous_variant	LOW	aslB	p.Leu367Leu
+SRR2584866	3947416	A	G	missense_variant	MODERATE	aslA	p.Tyr131His
+SRR2584866	3948303	CG	C	upstream_gene_variant	MODIFIER	aslA	
+SRR2584866	3952766	T	C	upstream_gene_variant	MODIFIER	aslA	
+SRR2584866	4004862	A	G	synonymous_variant	LOW	ubiD	p.Gly468Gly
+SRR2584866	4022380	GTTTTTTTT	GTTTTTTTTT	upstream_gene_variant	MODIFIER	mobB	
+SRR2584866	4038529	GTTTTTTTTT	GTTTTTTTT	upstream_gene_variant	MODIFIER	glnL	
+SRR2584866	4046586	T	A	missense_variant	MODERATE	yihQ	p.Gln304His
+SRR2584866	4048980	C	T	synonymous_variant	LOW	yihS	p.Pro308Pro
+SRR2584866	4100183	A	G	missense_variant	MODERATE	hslU	p.Ser350Pro
+SRR2584866	4107018	T	A	synonymous_variant	LOW	ECB_03822	p.Pro123Pro
+SRR2584866	4134227	C	T	missense_variant	MODERATE	argE	p.Arg161His
+SRR2584866	4154522	A	G	missense_variant	MODERATE	coaA	p.Leu39Pro
+SRR2584866	4163775	C	T	missense_variant	MODERATE	rpoB	p.Arg974Cys
+SRR2584866	4164379	A	G	missense_variant	MODERATE	rpoB	p.Asn1175Ser
+SRR2584866	4165619	G	A	missense_variant	MODERATE	rpoC	p.Arg220His
+SRR2584866	4180200	T	G	missense_variant	MODERATE	yjaH	p.Val8Gly
+SRR2584866	4196682	C	A	stop_gained	HIGH	aceA	p.Cys43*
+SRR2584866	4199326	A	G	synonymous_variant	LOW	aceK	p.Glu396Glu
+SRR2584866	4201958	A	C	missense_variant	MODERATE	iclR	p.Leu201Arg
+SRR2584866	4207843	G	A	synonymous_variant	LOW	yjbB	p.Ala394Ala
+SRR2584866	4211840	C	A	missense_variant	MODERATE	lysC	p.Ala109Ser
+SRR2584866	4212514	T	C	upstream_gene_variant	MODIFIER	pepE	
+SRR2584866	4212600	G	A	upstream_gene_variant	MODIFIER	pepE	
+SRR2584866	4216922	G	T	missense_variant	MODERATE	yjbH	p.Trp119Cys
+SRR2584866	4221712	G	A	missense_variant	MODERATE	malG	p.Ala246Val
+SRR2584866	4227623	A	G	missense_variant	MODERATE	lamB	p.Thr241Ala
+SRR2584866	4234851	T	C	missense_variant	MODERATE	plsB	p.Asp183Gly
+SRR2584866	4245184	C	T	synonymous_variant	LOW	alr	p.Val157Val
+SRR2584866	4248049	T	C	upstream_gene_variant	MODIFIER	qor	
+SRR2584866	4250292	C	T	missense_variant	MODERATE	uvrA	p.Val838Met
+SRR2584866	4265633	G	A	synonymous_variant	LOW	acs	p.Gly224Gly
+SRR2584866	4286515	C	T	missense_variant	MODERATE	alsK	p.Arg36Gln
+SRR2584866	4342010	A	G	missense_variant	MODERATE	yjdC	p.Leu7Pro
+SRR2584866	4347725	C	T	missense_variant	MODERATE	fxsA	p.Pro114Leu
+SRR2584866	4347803	A	G	missense_variant	MODERATE	fxsA	p.Tyr140Cys
+SRR2584866	4349281	ATTTTTTTT	ATTTTTTT	upstream_gene_variant	MODIFIER	dcuA	
+SRR2584866	4356652	G	A	missense_variant	MODERATE	ampC	p.Thr335Ile
+SRR2584866	4363338	C	A	synonymous_variant	LOW	yjeM	p.Gly263Gly
+SRR2584866	4377265	A	G	missense_variant	MODERATE	mutL	p.Ser567Gly
+SRR2584866	4380317	A	G	missense_variant	MODERATE	hflK	p.Asp42Gly
+SRR2584866	4380609	C	T	synonymous_variant	LOW	hflK	p.Ala139Ala
+SRR2584866	4382294	C	T	synonymous_variant	LOW	hflC	p.Ala280Ala
+SRR2584866	4384556	C	T	missense_variant	MODERATE	yjeB	p.Ala71Val
+SRR2584866	4392683	ACCCC	ACCCCC	frameshift_variant	HIGH	aidB	p.Ala87fs
+SRR2584866	4423016	C	T	synonymous_variant	LOW	ytfJ	p.Leu7Leu
+SRR2584866	4423593	G	T	upstream_gene_variant	MODIFIER	ytfG	
+SRR2584866	4424649	T	C	synonymous_variant	LOW	ytfL	p.Leu108Leu
+SRR2584866	4429654	G	A	missense_variant	MODERATE	ytfN	p.Val596Met
+SRR2584866	4431393	TGG	T	frameshift_variant	HIGH	ytfN	p.Gly1176fs
+SRR2584866	4433347	A	G	missense_variant	MODERATE	ytfQ	p.Lys46Glu
+SRR2584866	4439519	A	G	missense_variant	MODERATE	mpl	p.Tyr162Cys
+SRR2584866	4461084	G	A	synonymous_variant	LOW	argI	p.Tyr120Tyr
+SRR2584866	4462040	C	T	upstream_gene_variant	MODIFIER	yjgI	
+SRR2584866	4471799	TCCCCCCC	TCCCCCCCC	frameshift_variant	HIGH	yjgR	p.Arg498fs
+SRR2584866	4472216	C	T	missense_variant	MODERATE	yjgR	p.Gly359Ser
+SRR2584866	4475804	AGGGGGGG	AGGGGGGGG	upstream_gene_variant	MODIFIER	yjgR	
+SRR2584866	4486277	C	T	missense_variant	MODERATE	yjhB	p.Arg110Cys
+SRR2584866	4491013	A	G	missense_variant	MODERATE	ECB_04148	p.Ile553Thr
+SRR2584866	4498157	G	A	synonymous_variant	LOW	fecC	p.Leu95Leu
+SRR2584866	4498856	T	C	missense_variant	MODERATE	fecB	p.Glu162Gly
+SRR2584866	4503582	T	C	synonymous_variant	LOW	insA-25	p.Cys8Cys
+SRR2584866	4509290	C	T	synonymous_variant	LOW	sgcC	p.Leu364Leu
+SRR2584866	4588672	A	G	missense_variant	MODERATE	mdoB	p.Ser2Pro
+SRR2584866	4593186	G	A	missense_variant	MODERATE	yjjQ	p.Arg159His
+SRR2584866	4603391	C	T	missense_variant	MODERATE	yjjV	p.Ala226Val
+SRR2584866	4603678	A	G	upstream_gene_variant	MODIFIER	deoC	
+SRR2584866	4603681	C	T	upstream_gene_variant	MODIFIER	deoC	
+SRR2584866	4603730	C	T	upstream_gene_variant	MODIFIER	deoC	
+SRR2584866	4603737	T	C	upstream_gene_variant	MODIFIER	deoC	
+SRR2584866	4604220	G	A	synonymous_variant	LOW	yjjW	p.Leu186Leu
+SRR2584866	4604577	G	C	synonymous_variant	LOW	yjjW	p.Gly67Gly
+SRR2584866	4613668	C	T	missense_variant	MODERATE	serB	p.Thr187Met
+SRR2584866	4616538	A	C	missense_variant	MODERATE	nadR	p.Tyr337Ser
+SRR2584866	4626487	C	T	upstream_gene_variant	MODIFIER	yjjX	
+SRR2584866	4629225	C	T	missense_variant	MODERATE	lasT	p.Pro42Ser
